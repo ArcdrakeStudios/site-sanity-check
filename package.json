@@ -25,5 +25,10 @@
   },
   "bugs": {
     "url": "https://github.com/ArcdrakeStudios/site-sanity-check/issues"
+  },
+  "overrides": {
+    "miniflare": {
+      "ws": "8.23.0"
+    }
   }
 }
